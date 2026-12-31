@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Tree</title>
+  <meta name="theme-color" content="#0b0f17">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="row">
+      <h1>Family Tree</h1><span id="count"></span><span class="grow"></span>
+      <button data-view="tree">Tree View</button><button data-view="fan">Fan View</button><button data-view="json">JSON</button>
+    </div>
+    <input id="search" type="search" placeholder="Find a person..." autocomplete="off">
+    <div class="row scroll">
+      <label>Family <select id="family"></select></label>
+      <label>Focus <select id="focus"></select></label>
+      <label class="fanonly">Generations <select id="gens"><option>4</option><option>5</option><option selected>6</option><option>7</option></select></label>
+      <button id="color" class="fanonly">Classic</button>
+    </div>
+    <div id="hits"></div>
+  </header>
+  <main>
+    <p id="status">Loading the family tree...</p>
+    <svg id="stage"><g id="world"></g></svg>
+    <div id="json" hidden>
+      <div class="row"><button id="copy">Copy</button><a class="btn" href="heritage.data.json" download>Download</a></div>
+      <pre></pre>
+    </div>
+    <div id="person" hidden></div>
+    <div id="palette" hidden></div>
+    <nav id="dock">
+      <button data-dock="palette" title="Lineage Color Palette">🎨</button>
+      <button data-dock="center" title="Center on Focus">🎯</button>
+      <button data-dock="fit" title="Fit All">⛶</button>
+      <button data-dock="in" title="Zoom In">+</button>
+      <span id="pct"></span>
+      <button data-dock="out" title="Zoom Out">−</button>
+    </nav>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
