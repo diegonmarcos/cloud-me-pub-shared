@@ -6,3 +6,4 @@ b_MyData/myhealth-tracker
 b_MyData/myid
 b_MyData/mymaps-mytrips
 b_MyData/myphotos
+b_MyData/myheritage
